@@ -4,7 +4,7 @@
 
 <div align="justify">
 
-¿Cuánto puede ignorar cada persona sin que una civilización deje de funcionar? ¿Y qué se pierde cuando quien sabe es una máquina? El teorema de la ignorancia fértil responde con cuatro relaciones. Aquí están el [texto completo](teorema-de-la-ignorancia-fertil-v6.2.pdf), de 32 páginas, y todo lo necesario para repetir su comprobación.
+¿Cuánto puede ignorar cada persona sin que una civilización deje de funcionar? ¿Y qué se pierde cuando quien sabe es una máquina? El teorema de la ignorancia fértil responde con cuatro relaciones. Aquí están el [texto completo](teorema-de-la-ignorancia-fertil-v6.2.pdf), de 32 páginas, y todo lo necesario para repetir su comprobación. También hay una [presentación del teorema](https://strangeloopfactory.com/ignorancia-fertil).
 
 | Relación | Qué dice |
 | --- | --- |
