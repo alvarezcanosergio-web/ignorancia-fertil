@@ -2,6 +2,8 @@
 
 [![comprobar](https://github.com/alvarezcanosergio-web/ignorancia-fertil/actions/workflows/comprobar.yml/badge.svg)](https://github.com/alvarezcanosergio-web/ignorancia-fertil/actions/workflows/comprobar.yml)
 
+<div align="justify">
+
 ¿Cuánto puede ignorar cada persona sin que una civilización deje de funcionar? ¿Y qué se pierde cuando quien sabe es una máquina? El teorema de la ignorancia fértil responde con cuatro relaciones. Este repositorio permite repetir su comprobación.
 
 | Relación | Qué dice |
@@ -42,3 +44,5 @@ El texto completo es un borrador sin revisión por pares (versión 6.2, 32 pági
 ## In English
 
 A civilization works even though each of its members ignores almost everything that sustains it. This repository contains the Lean 4 proofs of the *theorem of fertile ignorance*, which states how much know-how a population can sustain, how much of it people can hold once machines hold it too, and what can no longer be corrected when nobody knows. The main statement is `ignorancia_fertil`. [Check it in your browser](https://live.lean-lang.org/#url=https%3A%2F%2Fraw.githubusercontent.com%2Falvarezcanosergio-web%2Fignorancia-fertil%2Fmain%2FIgnoranciaFertil.lean&project=mathlib-v4.33.0), run `lean IgnoranciaFertil.lean`, or run `./comprobar.sh` to add a kernel replay and an independent check with nanoda. The accompanying paper is an unrefereed draft in Spanish, available on request.
+
+</div>
